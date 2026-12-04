@@ -1,0 +1,6 @@
+
+.env
+__pycache__/
+*.pyc
+tenderdesk.db
+.DS_Store
