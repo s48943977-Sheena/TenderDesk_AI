@@ -1,0 +1,5 @@
+streamlit
+google-genai
+python-dotenv
+PyMuPDF
+mcp>=1.28,<2
